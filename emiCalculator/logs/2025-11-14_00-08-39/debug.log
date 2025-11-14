@@ -1,0 +1,521 @@
+2025-11-14 00:08:39 INFO  [ConfigReader] - Config properties loaded successfully from 'config.properties'
+2025-11-14 00:08:39 INFO  [TestNgExecutionLogger] - TestNG @BeforeSuite: Initiating pre-run cleanup...
+2025-11-14 00:08:39 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 06c467d5-0749-4965-9af6-bf8108445390-result.json
+2025-11-14 00:08:39 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 2c9926e3-4722-404b-8527-a9b9eef1917a-result.json
+2025-11-14 00:08:39 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 30468b72-c522-4b26-8bfa-8f6cc53da56e-container.json
+2025-11-14 00:08:39 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 737f2371-de3d-42c5-912b-26d0b9e06379-result.json
+2025-11-14 00:08:39 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 7ec2be81-0d0b-426b-a27f-9cfb4080a7cd-container.json
+2025-11-14 00:08:39 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → a8b28192-f8cf-4d05-bcdb-c13de068c2fc-result.json
+2025-11-14 00:08:39 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → aacba238-5b6e-4614-a5d5-7f7d01469d96-container.json
+2025-11-14 00:08:39 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → b9906cf9-995f-47a4-aaa4-c0d33421fcc3-container.json
+2025-11-14 00:08:39 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → bcc0eb28-acaa-443e-9f4e-cb21bc49a3a1-attachment
+2025-11-14 00:08:39 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → c22989c8-8d16-47fe-adf1-f26a8d825fa9-result.json
+2025-11-14 00:08:39 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → d258083d-7a8e-4529-8958-c9b2861b01cd-container.json
+2025-11-14 00:08:39 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → e23f7e16-bcb2-4708-8520-024a4915d530-container.json
+2025-11-14 00:08:39 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → e4283047-a3af-41c8-9126-a6f90183117a-container.json
+2025-11-14 00:08:39 INFO  [SetupLogger] - Allure Cleanup: All previous allure results cleared.
+2025-11-14 00:08:39 INFO  [TestNgExecutionLogger] - Pre-run cleanup completed. Starting test suite execution...
+2025-11-14 00:08:39 INFO  [TestRunner] - Cucumber: Initiating pre-run cleanup...
+2025-11-14 00:08:39 INFO  [SetupLogger] - Allure Cleanup: No previous result files to delete.
+2025-11-14 00:08:39 INFO  [TestRunner] - Pre-run cleanup completed. Starting test suite execution...
+2025-11-14 00:08:39 INFO  [TestNgExecutionLogger] - TestNG: Initializing driver for browser: chrome
+2025-11-14 00:08:39 INFO  [TestNgExecutionLogger] - TestNG: Initializing driver for browser: MicrosoftEdge
+2025-11-14 00:08:40 INFO  [ExtentReportUtil] - ExtentReports initialized successfully at path: C:\Users\2407257\eclipse-workspace\emiCalculator/reports/LoanEMI_Report_2025-11-14_00-08-39.html
+2025-11-14 00:08:40 INFO  [ExtentReportUtil] - ExtentReports initialized successfully at path: C:\Users\2407257\eclipse-workspace\emiCalculator/reports/LoanEMI_Report_2025-11-14_00-08-39.html
+2025-11-14 00:08:40 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:08:40 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:08:41 INFO  [HooksLogger] - Browser parameter assigned to thread → MicrosoftEdge
+2025-11-14 00:08:41 INFO  [HooksLogger] - Browser parameter assigned to thread → chrome
+2025-11-14 00:08:41 INFO  [TestRunner] - Cucumber: Browser parameter assigned to thread → MicrosoftEdge
+2025-11-14 00:08:41 INFO  [TestRunner] - Cucumber: Browser parameter assigned to thread → chrome
+2025-11-14 00:08:41 INFO  [HooksLogger] - Cucumber: Launching test in 'local' mode with browser 'chrome'
+2025-11-14 00:08:41 INFO  [HooksLogger] - Cucumber: Launching test in 'local' mode with browser 'MicrosoftEdge'
+2025-11-14 00:08:41 INFO  [ExtentReportUtil] - ExtentReports initialized successfully at path: C:\Users\2407257\eclipse-workspace\emiCalculator/reports/LoanEMI_Report_2025-11-14_00-08-41.html
+2025-11-14 00:08:41 INFO  [ExtentReportUtil] - ExtentReports initialized successfully at path: C:\Users\2407257\eclipse-workspace\emiCalculator/reports/LoanEMI_Report_2025-11-14_00-08-41.html
+2025-11-14 00:08:41 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Validate Car Loan EMI
+2025-11-14 00:08:41 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:08:41 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Validate Car Loan EMI
+2025-11-14 00:08:41 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:08:44 INFO  [DriverLogger] - Local Chrome browser launched
+2025-11-14 00:08:44 INFO  [DriverLogger] - Local Chrome browser launched
+2025-11-14 00:08:44 INFO  [TestNgExecutionLogger] - Navigated to base URL: https://emicalculator.net/
+2025-11-14 00:08:44 INFO  [TestNgExecutionLogger] - TestNG: Running Car Loan EMI calculation test
+2025-11-14 00:08:44 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Car Loan EMI Calculation
+2025-11-14 00:08:44 INFO  [JsonUtil] - Attempting to read test case 'TC01' from file: src/test/resources/test-data/inputData.json
+2025-11-14 00:08:46 INFO  [JsonUtil] - Successfully retrieved test case 'TC01'
+2025-11-14 00:08:46 INFO  [CarLoanLogger] - Initialized CarLoanPage with testData key 'TC01'
+2025-11-14 00:08:46 INFO  [CarLoanLogger] - Starting Car Loan calculation using test data
+2025-11-14 00:08:46 DEBUG [CarLoanLogger] - Test Inputs — Amount: ₹1500000, Rate: 9.5%, Tenure: 1 year(s)
+2025-11-14 00:08:48 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:08:55 WARN  [RetryLogger] - Retrying test: 'runScenario' | Attempt: 1/3
+2025-11-14 00:08:55 INFO  [HooksLogger] - Cucumber: Launching test in 'local' mode with browser 'MicrosoftEdge'
+2025-11-14 00:08:55 INFO  [ExtentReportUtil] - ExtentReports initialized successfully at path: C:\Users\2407257\eclipse-workspace\emiCalculator/reports/LoanEMI_Report_2025-11-14_00-08-55.html
+2025-11-14 00:08:55 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Validate Car Loan EMI
+2025-11-14 00:08:55 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:09:00 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:09:06 WARN  [RetryLogger] - Retrying test: 'runScenario' | Attempt: 2/3
+2025-11-14 00:09:06 INFO  [HooksLogger] - Cucumber: Launching test in 'local' mode with browser 'MicrosoftEdge'
+2025-11-14 00:09:06 INFO  [ExtentReportUtil] - ExtentReports initialized successfully at path: C:\Users\2407257\eclipse-workspace\emiCalculator/reports/LoanEMI_Report_2025-11-14_00-09-06.html
+2025-11-14 00:09:06 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Validate Car Loan EMI
+2025-11-14 00:09:06 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:09:12 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:09:18 WARN  [RetryLogger] - Retrying test: 'runScenario' | Attempt: 3/3
+2025-11-14 00:09:18 INFO  [HooksLogger] - Cucumber: Launching test in 'local' mode with browser 'MicrosoftEdge'
+2025-11-14 00:09:18 INFO  [ExtentReportUtil] - ExtentReports initialized successfully at path: C:\Users\2407257\eclipse-workspace\emiCalculator/reports/LoanEMI_Report_2025-11-14_00-09-18.html
+2025-11-14 00:09:18 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Validate Car Loan EMI
+2025-11-14 00:09:18 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:09:23 INFO  [HooksLogger] - Navigated to base URL: https://emicalculator.net/
+2025-11-14 00:09:23 INFO  [CucumberLogger] - Cucumber: Launched EMI calculator site via Hooks
+2025-11-14 00:09:23 INFO  [JsonUtil] - Attempting to read test case 'TC01' from file: src/test/resources/test-data/inputData.json
+2025-11-14 00:09:23 INFO  [JsonUtil] - Successfully retrieved test case 'TC01'
+2025-11-14 00:09:23 INFO  [CarLoanLogger] - Initialized CarLoanPage with testData key 'TC01'
+2025-11-14 00:09:23 INFO  [CarLoanLogger] - Starting Car Loan calculation using test data
+2025-11-14 00:09:23 DEBUG [CarLoanLogger] - Test Inputs — Amount: ₹1500000, Rate: 9.5%, Tenure: 1 year(s)
+2025-11-14 00:09:24 INFO  [CarLoanLogger] - Clicked on Car Loan tab
+2025-11-14 00:09:24 INFO  [WaitUtil] - Implicit wait applied for 2 seconds
+2025-11-14 00:09:24 INFO  [CarLoanLogger] - Clicked on Car Loan tab
+2025-11-14 00:09:24 INFO  [WaitUtil] - Implicit wait applied for 2 seconds
+2025-11-14 00:09:24 DEBUG [CarLoanLogger] - Entered Loan Amount: ₹1500000
+2025-11-14 00:09:24 DEBUG [CarLoanLogger] - Entered Loan Amount: ₹1500000
+2025-11-14 00:09:24 DEBUG [CarLoanLogger] - Entered Interest Rate: 9.5%
+2025-11-14 00:09:24 DEBUG [CarLoanLogger] - Entered Interest Rate: 9.5%
+2025-11-14 00:09:24 DEBUG [CarLoanLogger] - Entered Loan Tenure: 1 year(s)
+2025-11-14 00:09:24 DEBUG [CarLoanLogger] - Entered Loan Tenure: 1 year(s)
+2025-11-14 00:09:24 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:09:24 DEBUG [CarLoanLogger] - Selected EMI Advance and then EMI Arrears options
+2025-11-14 00:09:24 INFO  [WaitUtil] - Implicit wait applied for 2 seconds
+2025-11-14 00:09:24 DEBUG [CarLoanLogger] - Selected EMI Advance and then EMI Arrears options
+2025-11-14 00:09:24 INFO  [WaitUtil] - Implicit wait applied for 2 seconds
+2025-11-14 00:09:24 DEBUG [CarLoanLogger] - Fetched from page — EMI: ₹131525.0, Interest: ₹78303.0
+2025-11-14 00:09:24 INFO  [CarLoanLogger] - Expected EMI: ₹131525.27, Actual EMI: ₹131525.0
+2025-11-14 00:09:24 INFO  [CarLoanLogger] - Expected Interest: ₹78303.21, Actual Interest: ₹78303.0
+2025-11-14 00:09:24 INFO  [CarLoanLogger] - Validation passed — EMI and Interest match expected values
+2025-11-14 00:09:24 INFO  [CucumberLogger] - Cucumber: Executed car loan EMI calculation
+2025-11-14 00:09:24 INFO  [CucumberLogger] - Cucumber: Car loan EMI and interest were validated within the page method
+2025-11-14 00:09:24 INFO  [HooksLogger] - Cucumber: Test completed - 'Validate Car Loan EMI'
+2025-11-14 00:09:24 DEBUG [CarLoanLogger] - Fetched from page — EMI: ₹131525.0, Interest: ₹78303.0
+2025-11-14 00:09:24 INFO  [CarLoanLogger] - Expected EMI: ₹131525.27, Actual EMI: ₹131525.0
+2025-11-14 00:09:24 INFO  [CarLoanLogger] - Expected Interest: ₹78303.21, Actual Interest: ₹78303.0
+2025-11-14 00:09:24 INFO  [CarLoanLogger] - Validation passed — EMI and Interest match expected values
+2025-11-14 00:09:24 INFO  [TestNgExecutionLogger] - TestNG: Test 'testCarLoanEMICalculation' passed
+2025-11-14 00:09:24 INFO  [TestNgExecutionLogger] - TestNG: Running Home Loan EMI data extraction test
+2025-11-14 00:09:24 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Home Loan EMI Data Extraction
+2025-11-14 00:09:24 INFO  [JsonUtil] - Attempting to read test case 'TC02' from file: src/test/resources/test-data/inputData.json
+2025-11-14 00:09:24 INFO  [JsonUtil] - Successfully retrieved test case 'TC02'
+2025-11-14 00:09:24 INFO  [HomeLoanLogger] - Initialized HomeLoanPage with test data key 'TC02'
+2025-11-14 00:09:24 INFO  [HomeLoanLogger] - Navigating to Home Loan EMI Calculator
+2025-11-14 00:09:24 INFO  [ScreenshotUtil] - Screenshot captured and saved: C:\Users\2407257\eclipse-workspace\emiCalculator\screenshots\Before_Browser_Close_20251114_000924.png
+2025-11-14 00:09:28 INFO  [DriverLogger] - Driver session closed and removed from thread
+2025-11-14 00:09:28 INFO  [HooksLogger] - Cucumber: Launching test in 'local' mode with browser 'chrome'
+2025-11-14 00:09:28 INFO  [ExtentReportUtil] - ExtentReports initialized successfully at path: C:\Users\2407257\eclipse-workspace\emiCalculator/reports/LoanEMI_Report_2025-11-14_00-09-28.html
+2025-11-14 00:09:28 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Extract Home Loan EMI and Amortization Table
+2025-11-14 00:09:28 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:09:29 INFO  [RetryLogger] - Max retry limit reached for test: 'runScenario'. No further attempts.
+2025-11-14 00:09:29 INFO  [HooksLogger] - Cucumber: Launching test in 'local' mode with browser 'MicrosoftEdge'
+2025-11-14 00:09:29 INFO  [ExtentReportUtil] - ExtentReports initialized successfully at path: C:\Users\2407257\eclipse-workspace\emiCalculator/reports/LoanEMI_Report_2025-11-14_00-09-29.html
+2025-11-14 00:09:29 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Extract Home Loan EMI and Amortization Table
+2025-11-14 00:09:29 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:09:30 INFO  [DriverLogger] - Local Chrome browser launched
+2025-11-14 00:09:34 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:09:36 ERROR [HomeLoanLogger] - Exception during Home Loan EMI flow
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[@title='Loan Calculators, Widgets & Rates']' (tried for 10 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228) ~[selenium-support-4.33.0.jar:?]
+	at com.loanemi.utils.WaitUtil.waitForClickability(WaitUtil.java:72) ~[test-classes/:?]
+	at com.loanemi.pages.HomeLoanPage.calculateAndExtractHomeLoanEMI(HomeLoanPage.java:196) ~[test-classes/:?]
+	at com.loanemi.tests.LoanEMITest.testHomeLoanEMIDataExtraction(LoanEMITest.java:93) ~[test-classes/:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.8.0.jar:7.8.0]
+	at java.util.ArrayList.forEach(ArrayList.java:1596) ~[?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:848) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.TestRunner.run(TestRunner.java:621) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58) ~[testng-7.8.0.jar:7.8.0]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title='Loan Calculators, Widgets & Rates']"}
+  (Session info: chrome=141.0.7390.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [38078936723f972f0994339f8346324a, findElement {value=//a[@title='Loan Calculators, Widgets & Rates'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.108, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\2407257\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64503}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64503/devtoo..., se:cdpVersion: 141.0.7390.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 38078936723f972f0994339f8346324a
+	at jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[?:?]
+	at java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502) ~[?:?]
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:486) ~[?:?]
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38) ~[selenium-support-4.33.0.jar:?]
+	at jdk.proxy2.$Proxy48.isDisplayed(Unknown Source) ~[?:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:656) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:652) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203) ~[selenium-support-4.33.0.jar:?]
+	... 23 more
+2025-11-14 00:09:36 WARN  [RetryLogger] - Retrying test: 'testHomeLoanEMIDataExtraction' | Attempt: 1/3
+2025-11-14 00:09:36 WARN  [TestNgExecutionLogger] - TestNG: Test 'testHomeLoanEMIDataExtraction' skipped
+2025-11-14 00:09:36 INFO  [TestNgExecutionLogger] - TestNG: Running Home Loan EMI data extraction test
+2025-11-14 00:09:36 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Home Loan EMI Data Extraction
+2025-11-14 00:09:36 INFO  [JsonUtil] - Attempting to read test case 'TC02' from file: src/test/resources/test-data/inputData.json
+2025-11-14 00:09:36 INFO  [JsonUtil] - Successfully retrieved test case 'TC02'
+2025-11-14 00:09:36 INFO  [HomeLoanLogger] - Initialized HomeLoanPage with test data key 'TC02'
+2025-11-14 00:09:36 INFO  [HomeLoanLogger] - Navigating to Home Loan EMI Calculator
+2025-11-14 00:09:39 WARN  [RetryLogger] - Retrying test: 'runScenario' | Attempt: 1/3
+2025-11-14 00:09:39 INFO  [HooksLogger] - Cucumber: Launching test in 'local' mode with browser 'MicrosoftEdge'
+2025-11-14 00:09:39 INFO  [ExtentReportUtil] - ExtentReports initialized successfully at path: C:\Users\2407257\eclipse-workspace\emiCalculator/reports/LoanEMI_Report_2025-11-14_00-09-39.html
+2025-11-14 00:09:39 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Extract Home Loan EMI and Amortization Table
+2025-11-14 00:09:39 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:09:45 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:09:50 WARN  [RetryLogger] - Retrying test: 'runScenario' | Attempt: 2/3
+2025-11-14 00:09:50 INFO  [HooksLogger] - Cucumber: Launching test in 'local' mode with browser 'MicrosoftEdge'
+2025-11-14 00:09:50 INFO  [ExtentReportUtil] - ExtentReports initialized successfully at path: C:\Users\2407257\eclipse-workspace\emiCalculator/reports/LoanEMI_Report_2025-11-14_00-09-50.html
+2025-11-14 00:09:50 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Extract Home Loan EMI and Amortization Table
+2025-11-14 00:09:50 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:09:51 ERROR [HomeLoanLogger] - Exception during Home Loan EMI flow
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[@title='Loan Calculators, Widgets & Rates']' (tried for 10 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228) ~[selenium-support-4.33.0.jar:?]
+	at com.loanemi.utils.WaitUtil.waitForClickability(WaitUtil.java:72) ~[test-classes/:?]
+	at com.loanemi.pages.HomeLoanPage.calculateAndExtractHomeLoanEMI(HomeLoanPage.java:196) ~[test-classes/:?]
+	at com.loanemi.tests.LoanEMITest.testHomeLoanEMIDataExtraction(LoanEMITest.java:93) ~[test-classes/:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:248) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.8.0.jar:7.8.0]
+	at java.util.ArrayList.forEach(ArrayList.java:1596) ~[?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:848) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.TestRunner.run(TestRunner.java:621) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58) ~[testng-7.8.0.jar:7.8.0]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title='Loan Calculators, Widgets & Rates']"}
+  (Session info: chrome=141.0.7390.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [38078936723f972f0994339f8346324a, findElement {value=//a[@title='Loan Calculators, Widgets & Rates'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.108, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\2407257\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64503}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64503/devtoo..., se:cdpVersion: 141.0.7390.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 38078936723f972f0994339f8346324a
+	at jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[?:?]
+	at java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502) ~[?:?]
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:486) ~[?:?]
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38) ~[selenium-support-4.33.0.jar:?]
+	at jdk.proxy2.$Proxy48.isDisplayed(Unknown Source) ~[?:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:656) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:652) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203) ~[selenium-support-4.33.0.jar:?]
+	... 23 more
+2025-11-14 00:09:51 WARN  [RetryLogger] - Retrying test: 'testHomeLoanEMIDataExtraction' | Attempt: 2/3
+2025-11-14 00:09:51 WARN  [TestNgExecutionLogger] - TestNG: Test 'testHomeLoanEMIDataExtraction' skipped
+2025-11-14 00:09:51 INFO  [TestNgExecutionLogger] - TestNG: Running Home Loan EMI data extraction test
+2025-11-14 00:09:51 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Home Loan EMI Data Extraction
+2025-11-14 00:09:51 INFO  [JsonUtil] - Attempting to read test case 'TC02' from file: src/test/resources/test-data/inputData.json
+2025-11-14 00:09:51 INFO  [JsonUtil] - Successfully retrieved test case 'TC02'
+2025-11-14 00:09:51 INFO  [HomeLoanLogger] - Initialized HomeLoanPage with test data key 'TC02'
+2025-11-14 00:09:51 INFO  [HomeLoanLogger] - Navigating to Home Loan EMI Calculator
+2025-11-14 00:09:56 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:10:02 WARN  [RetryLogger] - Retrying test: 'runScenario' | Attempt: 3/3
+2025-11-14 00:10:02 INFO  [HooksLogger] - Cucumber: Launching test in 'local' mode with browser 'MicrosoftEdge'
+2025-11-14 00:10:02 INFO  [ExtentReportUtil] - ExtentReports initialized successfully at path: C:\Users\2407257\eclipse-workspace\emiCalculator/reports/LoanEMI_Report_2025-11-14_00-10-02.html
+2025-11-14 00:10:02 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Extract Home Loan EMI and Amortization Table
+2025-11-14 00:10:02 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:10:05 ERROR [HomeLoanLogger] - Exception during Home Loan EMI flow
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[@title='Loan Calculators, Widgets & Rates']' (tried for 10 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228) ~[selenium-support-4.33.0.jar:?]
+	at com.loanemi.utils.WaitUtil.waitForClickability(WaitUtil.java:72) ~[test-classes/:?]
+	at com.loanemi.pages.HomeLoanPage.calculateAndExtractHomeLoanEMI(HomeLoanPage.java:196) ~[test-classes/:?]
+	at com.loanemi.tests.LoanEMITest.testHomeLoanEMIDataExtraction(LoanEMITest.java:93) ~[test-classes/:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:248) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.8.0.jar:7.8.0]
+	at java.util.ArrayList.forEach(ArrayList.java:1596) ~[?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:848) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.TestRunner.run(TestRunner.java:621) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58) ~[testng-7.8.0.jar:7.8.0]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title='Loan Calculators, Widgets & Rates']"}
+  (Session info: chrome=141.0.7390.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [38078936723f972f0994339f8346324a, findElement {value=//a[@title='Loan Calculators, Widgets & Rates'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.108, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\2407257\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64503}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64503/devtoo..., se:cdpVersion: 141.0.7390.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 38078936723f972f0994339f8346324a
+	at jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[?:?]
+	at java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502) ~[?:?]
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:486) ~[?:?]
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38) ~[selenium-support-4.33.0.jar:?]
+	at jdk.proxy2.$Proxy48.isDisplayed(Unknown Source) ~[?:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:656) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:652) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203) ~[selenium-support-4.33.0.jar:?]
+	... 23 more
+2025-11-14 00:10:05 WARN  [RetryLogger] - Retrying test: 'testHomeLoanEMIDataExtraction' | Attempt: 3/3
+2025-11-14 00:10:05 WARN  [TestNgExecutionLogger] - TestNG: Test 'testHomeLoanEMIDataExtraction' skipped
+2025-11-14 00:10:05 INFO  [TestNgExecutionLogger] - TestNG: Running Home Loan EMI data extraction test
+2025-11-14 00:10:05 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Home Loan EMI Data Extraction
+2025-11-14 00:10:05 INFO  [JsonUtil] - Attempting to read test case 'TC02' from file: src/test/resources/test-data/inputData.json
+2025-11-14 00:10:05 INFO  [JsonUtil] - Successfully retrieved test case 'TC02'
+2025-11-14 00:10:05 INFO  [HomeLoanLogger] - Initialized HomeLoanPage with test data key 'TC02'
+2025-11-14 00:10:05 INFO  [HomeLoanLogger] - Navigating to Home Loan EMI Calculator
+2025-11-14 00:10:07 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:10:09 INFO  [HooksLogger] - Navigated to base URL: https://emicalculator.net/
+2025-11-14 00:10:09 INFO  [CucumberLogger] - Cucumber: Launched EMI calculator site via Hooks
+2025-11-14 00:10:09 INFO  [JsonUtil] - Attempting to read test case 'TC02' from file: src/test/resources/test-data/inputData.json
+2025-11-14 00:10:09 INFO  [JsonUtil] - Successfully retrieved test case 'TC02'
+2025-11-14 00:10:09 INFO  [HomeLoanLogger] - Initialized HomeLoanPage with test data key 'TC02'
+2025-11-14 00:10:09 INFO  [HomeLoanLogger] - Navigating to Home Loan EMI Calculator
+2025-11-14 00:10:13 INFO  [RetryLogger] - Max retry limit reached for test: 'runScenario'. No further attempts.
+2025-11-14 00:10:13 INFO  [HooksLogger] - Cucumber: Launching test in 'local' mode with browser 'MicrosoftEdge'
+2025-11-14 00:10:13 INFO  [ExtentReportUtil] - ExtentReports initialized successfully at path: C:\Users\2407257\eclipse-workspace\emiCalculator/reports/LoanEMI_Report_2025-11-14_00-10-13.html
+2025-11-14 00:10:13 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Validate EMI Calculator Fields and Sliders
+2025-11-14 00:10:13 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:10:18 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:10:19 ERROR [HomeLoanLogger] - Exception during Home Loan EMI flow
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[@title='Loan Calculators, Widgets & Rates']' (tried for 10 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228) ~[selenium-support-4.33.0.jar:?]
+	at com.loanemi.utils.WaitUtil.waitForClickability(WaitUtil.java:72) ~[test-classes/:?]
+	at com.loanemi.pages.HomeLoanPage.calculateAndExtractHomeLoanEMI(HomeLoanPage.java:196) ~[test-classes/:?]
+	at com.loanemi.stepdefs.LoanSteps.calculateHomeLoanEMI(LoanSteps.java:50) ~[test-classes/:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66) ~[cucumber-java-7.14.0.jar:7.14.0]
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24) ~[cucumber-java-7.14.0.jar:7.14.0]
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47) ~[cucumber-java-7.14.0.jar:7.14.0]
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29) ~[cucumber-java-7.14.0.jar:7.14.0]
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66) ~[cucumber-core-7.14.0.jar:7.14.0]
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63) ~[cucumber-core-7.14.0.jar:7.14.0]
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10) ~[cucumber-core-7.14.0.jar:7.14.0]
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84) ~[cucumber-core-7.14.0.jar:7.14.0]
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:56) ~[cucumber-core-7.14.0.jar:7.14.0]
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51) ~[cucumber-core-7.14.0.jar:7.14.0]
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84) ~[cucumber-core-7.14.0.jar:7.14.0]
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75) ~[cucumber-core-7.14.0.jar:7.14.0]
+	at io.cucumber.testng.TestNGCucumberRunner.lambda$runScenario$1(TestNGCucumberRunner.java:132) ~[cucumber-testng-7.14.0.jar:7.14.0]
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137) ~[cucumber-core-7.14.0.jar:7.14.0]
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23) ~[cucumber-core-7.14.0.jar:7.14.0]
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137) ~[cucumber-core-7.14.0.jar:7.14.0]
+	at io.cucumber.testng.TestNGCucumberRunner.runScenario(TestNGCucumberRunner.java:129) ~[cucumber-testng-7.14.0.jar:7.14.0]
+	at io.cucumber.testng.AbstractTestNGCucumberTests.runScenario(AbstractTestNGCucumberTests.java:35) ~[cucumber-testng-7.14.0.jar:7.14.0]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.8.0.jar:7.8.0]
+	at java.util.ArrayList.forEach(ArrayList.java:1596) ~[?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:848) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.TestRunner.run(TestRunner.java:621) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58) ~[testng-7.8.0.jar:7.8.0]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title='Loan Calculators, Widgets & Rates']"}
+  (Session info: chrome=141.0.7390.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a90e93b28887385cf8ec9b82ca0ba6b3, findElement {value=//a[@title='Loan Calculators, Widgets & Rates'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.108, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\2407257\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52911}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52911/devtoo..., se:cdpVersion: 141.0.7390.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a90e93b28887385cf8ec9b82ca0ba6b3
+	at jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[?:?]
+	at java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502) ~[?:?]
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:486) ~[?:?]
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38) ~[selenium-support-4.33.0.jar:?]
+	at jdk.proxy2.$Proxy48.isDisplayed(Unknown Source) ~[?:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:656) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:652) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203) ~[selenium-support-4.33.0.jar:?]
+	... 43 more
+2025-11-14 00:10:19 WARN  [HooksLogger] - Cucumber: Test failed - 'Extract Home Loan EMI and Amortization Table' | Capturing screenshot
+2025-11-14 00:10:19 INFO  [ScreenshotUtil] - Screenshot with path captured: C:\Users\2407257\eclipse-workspace\emiCalculator\screenshots\Extract Home Loan EMI and Amortization Table_20251114_001019.png
+2025-11-14 00:10:20 ERROR [HomeLoanLogger] - Exception during Home Loan EMI flow
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //a[@title='Loan Calculators, Widgets & Rates']' (tried for 10 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228) ~[selenium-support-4.33.0.jar:?]
+	at com.loanemi.utils.WaitUtil.waitForClickability(WaitUtil.java:72) ~[test-classes/:?]
+	at com.loanemi.pages.HomeLoanPage.calculateAndExtractHomeLoanEMI(HomeLoanPage.java:196) ~[test-classes/:?]
+	at com.loanemi.tests.LoanEMITest.testHomeLoanEMIDataExtraction(LoanEMITest.java:93) ~[test-classes/:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:248) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.8.0.jar:7.8.0]
+	at java.util.ArrayList.forEach(ArrayList.java:1596) ~[?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:848) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.TestRunner.run(TestRunner.java:621) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58) ~[testng-7.8.0.jar:7.8.0]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title='Loan Calculators, Widgets & Rates']"}
+  (Session info: chrome=141.0.7390.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [38078936723f972f0994339f8346324a, findElement {value=//a[@title='Loan Calculators, Widgets & Rates'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.108, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\2407257\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64503}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64503/devtoo..., se:cdpVersion: 141.0.7390.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 38078936723f972f0994339f8346324a
+	at jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[?:?]
+	at java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502) ~[?:?]
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:486) ~[?:?]
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361) ~[selenium-remote-driver-4.33.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38) ~[selenium-support-4.33.0.jar:?]
+	at jdk.proxy2.$Proxy48.isDisplayed(Unknown Source) ~[?:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:656) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:652) ~[selenium-support-4.33.0.jar:?]
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203) ~[selenium-support-4.33.0.jar:?]
+	... 23 more
+2025-11-14 00:10:20 INFO  [RetryLogger] - Max retry limit reached for test: 'testHomeLoanEMIDataExtraction'. No further attempts.
+2025-11-14 00:10:20 ERROR [TestNgExecutionLogger] - TestNG: Test 'testHomeLoanEMIDataExtraction' failed
+2025-11-14 00:10:20 INFO  [ScreenshotUtil] - Screenshot captured and saved: C:\Users\2407257\eclipse-workspace\emiCalculator\screenshots\Before_Browser_Close_20251114_001020.png
+2025-11-14 00:10:20 INFO  [ScreenshotUtil] - Screenshot with path captured: C:\Users\2407257\eclipse-workspace\emiCalculator\screenshots\testHomeLoanEMIDataExtraction_20251114_001020.png
+2025-11-14 00:10:20 INFO  [TestNgExecutionLogger] - TestNG: Quitting WebDriver and flushing ExtentReports
+2025-11-14 00:10:20 INFO  [ScreenshotUtil] - Screenshot captured and saved: C:\Users\2407257\eclipse-workspace\emiCalculator\screenshots\Before_Browser_Close_20251114_001020.png
+2025-11-14 00:10:23 WARN  [RetryLogger] - Retrying test: 'runScenario' | Attempt: 1/3
+2025-11-14 00:10:23 INFO  [HooksLogger] - Cucumber: Launching test in 'local' mode with browser 'MicrosoftEdge'
+2025-11-14 00:10:23 INFO  [ExtentReportUtil] - ExtentReports initialized successfully at path: C:\Users\2407257\eclipse-workspace\emiCalculator/reports/LoanEMI_Report_2025-11-14_00-10-23.html
+2025-11-14 00:10:23 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Validate EMI Calculator Fields and Sliders
+2025-11-14 00:10:23 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:10:25 INFO  [DriverLogger] - Driver session closed and removed from thread
+2025-11-14 00:10:25 WARN  [RetryLogger] - Retrying test: 'runScenario' | Attempt: 1/3
+2025-11-14 00:10:25 INFO  [HooksLogger] - Cucumber: Launching test in 'local' mode with browser 'chrome'
+2025-11-14 00:10:25 INFO  [ExtentReportUtil] - ExtentReports initialized successfully at path: C:\Users\2407257\eclipse-workspace\emiCalculator/reports/LoanEMI_Report_2025-11-14_00-10-25.html
+2025-11-14 00:10:25 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Extract Home Loan EMI and Amortization Table
+2025-11-14 00:10:25 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:10:26 INFO  [DriverLogger] - Driver session closed and removed from thread
+2025-11-14 00:10:27 INFO  [ExtentReportUtil] - ExtentReports flushed and written to disk.
+2025-11-14 00:10:28 INFO  [DriverLogger] - Local Chrome browser launched
+2025-11-14 00:10:29 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-11-14 00:10:34 WARN  [RetryLogger] - Retrying test: 'runScenario' | Attempt: 2/3
+2025-11-14 00:10:34 INFO  [HooksLogger] - Cucumber: Launching test in 'local' mode with browser 'MicrosoftEdge'
+2025-11-14 00:10:34 INFO  [ExtentReportUtil] - ExtentReports initialized successfully at path: C:\Users\2407257\eclipse-workspace\emiCalculator/reports/LoanEMI_Report_2025-11-14_00-10-34.html
+2025-11-14 00:10:34 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Validate EMI Calculator Fields and Sliders
+2025-11-14 00:10:34 INFO  [DriverLogger] - Execution mode: LOCAL

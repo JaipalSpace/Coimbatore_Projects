@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;allure.properties&apos; to &apos;emiCalculator/src/test/resources&apos;&#x0D;&#x0A;- Original project: &apos;CucumberProjDemo&apos;&#x0D;&#x0A;- Destination element: &apos;emiCalculator/src/test/resources&apos;&#x0D;&#x0A;- Original element: &apos;allure.properties&apos;" description="Copy file" destination="=emiCalculator/src\/test\/resources=/maven.pomderived=/true=/=/test=/true=/=/optional=/true=/" element1="src/test/resources/allure.properties" files="1" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1752446980365" units="0" version="1.0"/>
+</session>

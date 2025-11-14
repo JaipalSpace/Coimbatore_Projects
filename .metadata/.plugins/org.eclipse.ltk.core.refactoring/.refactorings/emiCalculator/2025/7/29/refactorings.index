@@ -1,0 +1,55 @@
+1752462553396	Delete element
+1752536006379	Rename resource 'car_emi.feature'
+1752536021909	Rename resource '01car_emi.feature'
+1752536035275	Rename resource 'credit_card_emi.feature'
+1752536055490	Rename resource '02_credit_card_emi.feature'
+1752536072493	Rename resource 'home_loan.feature'
+1752536085336	Rename resource 'emifield.feature'
+1752536096862	Rename resource 'emi_calculator.feature'
+1752536111830	Rename resource 'loanamountfield.feature'
+1752536129770	Rename resource 'loan_amount_calculator.feature'
+1752536147830	Rename resource 'tenurefield.feature'
+1752536165587	Rename resource 'loan_tenure_calculator.feature'
+1752536177377	Rename resource 'interestratefield.feature'
+1752536206097	Rename resource 'interest_rate_calculator.feature'
+1752536242890	Rename resource '12_interest_rate_calculator.feature'
+1752555772030	Delete element
+1752556771835	Delete element
+1752556967644	Copy file
+1752558389299	Delete element
+1752562138475	Delete element
+1752566229923	Delete element
+1752567018396	Delete element
+1752567047509	Delete element
+1752592354874	Delete element
+1752595306549	Delete element
+1752596209073	Delete element
+1752596825434	Delete element
+1752640435226	Delete elements
+1752640460940	Delete element
+1752640490053	Delete elements
+1752640533376	Delete elements
+1752640893399	Delete element
+1752654568280	Delete element
+1752656156138	Delete element
+1752662569218	Copy package
+1752662605973	Copy packages
+1752662662606	Copy elements
+1752662808997	Delete element
+1752662887473	Delete elements
+1752662904917	Delete elements
+1752663710824	Delete element
+1752748821191	Move 'inputData.json' to 'test-data'
+1752748824873	Move 'emi_data.xlsx' to 'test-data'
+1752750201218	Delete element
+1752750210050	Delete element
+1752750380183	Move 'config.properties' to 'test-data'
+1752750418968	Move 'allure.properties' to 'test-data'
+1752752313815	Delete element
+1752752347556	Delete element
+1752752398712	Delete element
+1752752468264	Delete element
+1752815819896	Move file
+1752826839637	Delete element
+1752827387522	Delete element
+1752939354868	Delete elements

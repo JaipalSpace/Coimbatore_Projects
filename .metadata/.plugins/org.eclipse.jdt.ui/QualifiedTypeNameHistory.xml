@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="org.openqa.selenium.chrome.ChromeDriver"/>
+    <fullyQualifiedTypeName name="java.lang.Thread"/>
+    <fullyQualifiedTypeName name="org.openqa.selenium.WebElement"/>
+    <fullyQualifiedTypeName name="io.github.bonigarcia.wdm.WebDriverManager"/>
+    <fullyQualifiedTypeName name="org.openqa.selenium.edge.EdgeDriver"/>
+    <fullyQualifiedTypeName name="org.openqa.selenium.WebDriver"/>
+    <fullyQualifiedTypeName name="com.employee.automation.base.DriverFactory"/>
+    <fullyQualifiedTypeName name="com.employee.automation.base.DriverSetup"/>
+    <fullyQualifiedTypeName name="com.employee.automation.utils.WaitUtil"/>
+    <fullyQualifiedTypeName name="java.net.SocketException"/>
+    <fullyQualifiedTypeName name="com.employee.automation.tests.EmployeeAutomationTest"/>
+    <fullyQualifiedTypeName name="com.loanemi.pages.CarLoanPage"/>
+    <fullyQualifiedTypeName name="com.loanemi.utils.WaitUtil"/>
+    <fullyQualifiedTypeName name="org.testng.annotations.Listeners"/>
+    <fullyQualifiedTypeName name="com.loanemi.pages.HomeLoanPage"/>
+    <fullyQualifiedTypeName name="org.testng.IRetryAnalyzer"/>
+    <fullyQualifiedTypeName name="java.io.ByteArrayInputStream"/>
+    <fullyQualifiedTypeName name="org.openqa.selenium.remote.RemoteWebDriver"/>
+    <fullyQualifiedTypeName name="com.loanemi.base.DriverSetup"/>
+    <fullyQualifiedTypeName name="com.loanemi.hooks.CucumberHooks"/>
+    <fullyQualifiedTypeName name="com.loanemi.utils.ExtentReportUtil"/>
+</qualifiedTypeNameHistroy>

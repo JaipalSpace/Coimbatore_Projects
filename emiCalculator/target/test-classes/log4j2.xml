@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="INFO" monitorInterval="30">
+	<Properties>
+		<!-- Timestamped folder for log output -->
+		<Property name="timestamp">${date:yyyy-MM-dd_HH-mm-ss}</Property>
+		<Property name="log-dir">logs/${timestamp}</Property>
+
+		<!-- Shared log pattern -->
+		<Property name="log-pattern">%d{yyyy-MM-dd HH:mm:ss} %-5level [%logger{1}] - %msg%n</Property>
+	</Properties>
+
+	<Appenders>
+		<!-- Console output (optional for debugging) -->
+		<Console name="Console" target="SYSTEM_OUT">
+			<PatternLayout pattern="${log-pattern}" />
+		</Console>
+
+		<!-- Rolling File for INFO logs -->
+		<RollingFile name="InfoLogger"
+			fileName="${log-dir}/info.log"
+			filePattern="${log-dir}/info-%i.log.gz">
+			<PatternLayout pattern="${log-pattern}" />
+			<Policies>
+				<SizeBasedTriggeringPolicy size="2MB" />
+			</Policies>
+			<Filters>
+				<ThresholdFilter level="INFO" onMatch="ACCEPT"
+					onMismatch="DENY" />
+			</Filters>
+		</RollingFile>
+
+		<!-- Rolling File for DEBUG logs -->
+		<RollingFile name="DebugLogger"
+			fileName="${log-dir}/debug.log"
+			filePattern="${log-dir}/debug-%i.log.gz">
+			<PatternLayout pattern="${log-pattern}" />
+			<Policies>
+				<SizeBasedTriggeringPolicy size="2MB" />
+			</Policies>
+			<Filters>
+				<ThresholdFilter level="DEBUG" onMatch="ACCEPT"
+					onMismatch="DENY" />
+			</Filters>
+		</RollingFile>
+
+		<!-- Rolling File for WARN logs -->
+		<RollingFile name="WarnLogger"
+			fileName="${log-dir}/warn.log"
+			filePattern="${log-dir}/warn-%i.log.gz">
+			<PatternLayout pattern="${log-pattern}" />
+			<Policies>
+				<SizeBasedTriggeringPolicy size="2MB" />
+			</Policies>
+			<Filters>
+				<ThresholdFilter level="WARN" onMatch="ACCEPT"
+					onMismatch="DENY" />
+			</Filters>
+		</RollingFile>
+
+		<!-- Rolling File for ERROR logs -->
+		<RollingFile name="ErrorLogger"
+			fileName="${log-dir}/error.log"
+			filePattern="${log-dir}/error-%i.log.gz">
+			<PatternLayout pattern="${log-pattern}" />
+			<Policies>
+				<SizeBasedTriggeringPolicy size="2MB" />
+			</Policies>
+			<Filters>
+				<ThresholdFilter level="ERROR" onMatch="ACCEPT"
+					onMismatch="DENY" />
+			</Filters>
+		</RollingFile>
+	</Appenders>
+
+	<Loggers>
+		<!-- Custom logger mappings -->
+		<Logger name="DriverLogger" level="debug" additivity="false">
+			<AppenderRef ref="DebugLogger" />
+			<AppenderRef ref="InfoLogger" />
+			<AppenderRef ref="ErrorLogger" />
+		</Logger>
+
+		<Logger name="HooksLogger" level="debug" additivity="false">
+			<AppenderRef ref="DebugLogger" />
+			<AppenderRef ref="InfoLogger" />
+			<AppenderRef ref="ErrorLogger" />
+		</Logger>
+
+		<Logger name="CarLoanLogger" level="debug" additivity="false">
+			<AppenderRef ref="DebugLogger" />
+			<AppenderRef ref="InfoLogger" />
+			<AppenderRef ref="ErrorLogger" />
+		</Logger>
+
+		<Logger name="CreditCardLogger" level="debug"
+			additivity="false">
+			<AppenderRef ref="DebugLogger" />
+			<AppenderRef ref="InfoLogger" />
+			<AppenderRef ref="ErrorLogger" />
+		</Logger>
+
+		<Logger name="HomeLoanLogger" level="debug" additivity="false">
+			<AppenderRef ref="DebugLogger" />
+			<AppenderRef ref="InfoLogger" />
+			<AppenderRef ref="ErrorLogger" />
+		</Logger>
+
+		<Logger name="LoanCalculatorLogger" level="debug"
+			additivity="false">
+			<AppenderRef ref="DebugLogger" />
+			<AppenderRef ref="InfoLogger" />
+			<AppenderRef ref="ErrorLogger" />
+		</Logger>
+
+		<Logger name="RetryLogger" level="debug" additivity="false">
+			<AppenderRef ref="DebugLogger" />
+			<AppenderRef ref="InfoLogger" />
+			<AppenderRef ref="ErrorLogger" />
+		</Logger>
+
+		<!-- Root fallback -->
+		<Root level="info">
+			<!-- <AppenderRef ref="Console" /> -->
+			<AppenderRef ref="InfoLogger" />
+			<AppenderRef ref="DebugLogger" />
+			<AppenderRef ref="ErrorLogger" />
+		</Root>
+	</Loggers>
+</Configuration>

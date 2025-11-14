@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1698","testCarLoanEMICalculation","Loan EMI Automation Suite","Fri Nov 14 00:02:17 IST 2025","passed","Fri Nov 14 00:02:19 IST 2025","com.loanemi.tests.LoanEMITest","TestNG - Chrome","com.loanemi.tests.LoanEMITest","testCarLoanEMICalculation"
+"","14326","testHomeLoanEMIDataExtraction","Loan EMI Automation Suite","Fri Nov 14 00:03:02 IST 2025","failed","Fri Nov 14 00:03:16 IST 2025","com.loanemi.tests.LoanEMITest","TestNG - Chrome","com.loanemi.tests.LoanEMITest","testHomeLoanEMIDataExtraction"

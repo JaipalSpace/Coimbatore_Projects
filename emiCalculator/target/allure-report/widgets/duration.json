@@ -1,0 +1,1 @@
+[{"uid":"c67d3844c1ea4798","name":"testCarLoanEMICalculation","time":{"start":1763058737394,"stop":1763058739092,"duration":1698},"status":"passed","severity":"normal"},{"uid":"11e26f4faaeba71d","name":"testHomeLoanEMIDataExtraction","time":{"start":1763058782534,"stop":1763058796860,"duration":14326},"status":"failed","severity":"normal"}]

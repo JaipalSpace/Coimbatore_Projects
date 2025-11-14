@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="22" passed="22" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-21T11:23:35 IST" name="Loan EMI Automation Suite" finished-at="2025-07-21T11:31:37 IST" duration-ms="482153">
+    <groups>
+    </groups>
+    <test started-at="2025-07-21T11:23:35 IST" name="TestNG - Edge" finished-at="2025-07-21T11:31:24 IST" duration-ms="468921">
+      <class name="com.loanemi.tests.LoanEMITest">
+        <test-method is-config="true" signature="beforeSuiteSetup()[pri:0, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:23:35 IST" name="beforeSuiteSetup" finished-at="2025-07-21T11:23:35 IST" duration-ms="89" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuiteSetup -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:23:35 IST" name="setUp" finished-at="2025-07-21T11:24:19 IST" duration-ms="43683" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[MicrosoftEdge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCarLoanEMICalculation()[pri:1, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:24:19 IST" name="testCarLoanEMICalculation" finished-at="2025-07-21T11:24:20 IST" duration-ms="1118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCarLoanEMICalculation -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:24:20 IST" name="captureResult" finished-at="2025-07-21T11:24:20 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCarLoanEMICalculation status=SUCCESS method=LoanEMITest.testCarLoanEMICalculation()[pri:1, instance:com.loanemi.tests.LoanEMITest@66ea1466] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testHomeLoanEMIDataExtraction()[pri:2, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:24:20 IST" name="testHomeLoanEMIDataExtraction" finished-at="2025-07-21T11:25:23 IST" duration-ms="62313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testHomeLoanEMIDataExtraction -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:25:23 IST" name="captureResult" finished-at="2025-07-21T11:25:23 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testHomeLoanEMIDataExtraction status=SUCCESS method=LoanEMITest.testHomeLoanEMIDataExtraction()[pri:2, instance:com.loanemi.tests.LoanEMITest@66ea1466] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testOnlyEMICalculatorFields()[pri:3, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:25:23 IST" name="testOnlyEMICalculatorFields" finished-at="2025-07-21T11:26:02 IST" duration-ms="39773" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOnlyEMICalculatorFields -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:26:02 IST" name="captureResult" finished-at="2025-07-21T11:26:02 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testOnlyEMICalculatorFields status=SUCCESS method=LoanEMITest.testOnlyEMICalculatorFields()[pri:3, instance:com.loanemi.tests.LoanEMITest@66ea1466] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testEMICalculatorUIValidation()[pri:4, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:26:02 IST" name="testEMICalculatorUIValidation" finished-at="2025-07-21T11:26:42 IST" duration-ms="39108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEMICalculatorUIValidation -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:26:42 IST" name="captureResult" finished-at="2025-07-21T11:26:42 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testEMICalculatorUIValidation status=SUCCESS method=LoanEMITest.testEMICalculatorUIValidation()[pri:4, instance:com.loanemi.tests.LoanEMITest@66ea1466] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testOnlyLoanAmountCalculatorFields()[pri:5, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:26:42 IST" name="testOnlyLoanAmountCalculatorFields" finished-at="2025-07-21T11:27:21 IST" duration-ms="39734" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOnlyLoanAmountCalculatorFields -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:27:21 IST" name="captureResult" finished-at="2025-07-21T11:27:21 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testOnlyLoanAmountCalculatorFields status=SUCCESS method=LoanEMITest.testOnlyLoanAmountCalculatorFields()[pri:5, instance:com.loanemi.tests.LoanEMITest@66ea1466] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testLoanAmountCalculatorUIValidation()[pri:6, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:27:21 IST" name="testLoanAmountCalculatorUIValidation" finished-at="2025-07-21T11:28:00 IST" duration-ms="39098" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoanAmountCalculatorUIValidation -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:28:00 IST" name="captureResult" finished-at="2025-07-21T11:28:00 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoanAmountCalculatorUIValidation status=SUCCESS method=LoanEMITest.testLoanAmountCalculatorUIValidation()[pri:6, instance:com.loanemi.tests.LoanEMITest@66ea1466] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testOnlyLoanTenureCalculatorFields()[pri:7, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:28:00 IST" name="testOnlyLoanTenureCalculatorFields" finished-at="2025-07-21T11:28:43 IST" duration-ms="42491" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOnlyLoanTenureCalculatorFields -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:28:43 IST" name="captureResult" finished-at="2025-07-21T11:28:43 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testOnlyLoanTenureCalculatorFields status=SUCCESS method=LoanEMITest.testOnlyLoanTenureCalculatorFields()[pri:7, instance:com.loanemi.tests.LoanEMITest@66ea1466] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testLoanTenureCalculatorUIValidation()[pri:8, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:28:43 IST" name="testLoanTenureCalculatorUIValidation" finished-at="2025-07-21T11:29:22 IST" duration-ms="38897" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoanTenureCalculatorUIValidation -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:29:22 IST" name="captureResult" finished-at="2025-07-21T11:29:22 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoanTenureCalculatorUIValidation status=SUCCESS method=LoanEMITest.testLoanTenureCalculatorUIValidation()[pri:8, instance:com.loanemi.tests.LoanEMITest@66ea1466] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testOnlyInterestRateCalculatorFields()[pri:9, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:29:22 IST" name="testOnlyInterestRateCalculatorFields" finished-at="2025-07-21T11:30:02 IST" duration-ms="39793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOnlyInterestRateCalculatorFields -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:30:02 IST" name="captureResult" finished-at="2025-07-21T11:30:02 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testOnlyInterestRateCalculatorFields status=SUCCESS method=LoanEMITest.testOnlyInterestRateCalculatorFields()[pri:9, instance:com.loanemi.tests.LoanEMITest@66ea1466] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testInterestRateCalculatorUIValidation()[pri:10, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:30:02 IST" name="testInterestRateCalculatorUIValidation" finished-at="2025-07-21T11:30:41 IST" duration-ms="39248" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInterestRateCalculatorUIValidation -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:30:41 IST" name="captureResult" finished-at="2025-07-21T11:30:41 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInterestRateCalculatorUIValidation status=SUCCESS method=LoanEMITest.testInterestRateCalculatorUIValidation()[pri:10, instance:com.loanemi.tests.LoanEMITest@66ea1466] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testCreditCardEMICalculatorCalculation()[pri:11, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:30:41 IST" name="testCreditCardEMICalculatorCalculation" finished-at="2025-07-21T11:31:20 IST" duration-ms="38832" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreditCardEMICalculatorCalculation -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:31:20 IST" name="captureResult" finished-at="2025-07-21T11:31:20 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCreditCardEMICalculatorCalculation status=SUCCESS method=LoanEMITest.testCreditCardEMICalculatorCalculation()[pri:11, instance:com.loanemi.tests.LoanEMITest@66ea1466] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:31:20 IST" name="tearDown" finished-at="2025-07-21T11:31:24 IST" duration-ms="4478" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="generateAndLaunchAllureReport()[pri:0, instance:com.loanemi.tests.LoanEMITest@66ea1466]" started-at="2025-07-21T11:31:37 IST" name="generateAndLaunchAllureReport" finished-at="2025-07-21T11:31:37 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- generateAndLaunchAllureReport -->
+      </class> <!-- com.loanemi.tests.LoanEMITest -->
+    </test> <!-- TestNG - Edge -->
+    <test started-at="2025-07-21T11:23:35 IST" name="TestNG - Chrome" finished-at="2025-07-21T11:31:37 IST" duration-ms="482153">
+      <class name="com.loanemi.tests.LoanEMITest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:23:35 IST" name="setUp" finished-at="2025-07-21T11:24:19 IST" duration-ms="43838" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCarLoanEMICalculation()[pri:1, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:24:19 IST" name="testCarLoanEMICalculation" finished-at="2025-07-21T11:24:20 IST" duration-ms="994" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCarLoanEMICalculation -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:24:20 IST" name="captureResult" finished-at="2025-07-21T11:24:20 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCarLoanEMICalculation status=SUCCESS method=LoanEMITest.testCarLoanEMICalculation()[pri:1, instance:com.loanemi.tests.LoanEMITest@2fab4aff] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testHomeLoanEMIDataExtraction()[pri:2, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:24:20 IST" name="testHomeLoanEMIDataExtraction" finished-at="2025-07-21T11:25:23 IST" duration-ms="62369" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testHomeLoanEMIDataExtraction -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:25:23 IST" name="captureResult" finished-at="2025-07-21T11:25:23 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testHomeLoanEMIDataExtraction status=SUCCESS method=LoanEMITest.testHomeLoanEMIDataExtraction()[pri:2, instance:com.loanemi.tests.LoanEMITest@2fab4aff] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testOnlyEMICalculatorFields()[pri:3, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:25:23 IST" name="testOnlyEMICalculatorFields" finished-at="2025-07-21T11:26:19 IST" duration-ms="55977" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOnlyEMICalculatorFields -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:26:19 IST" name="captureResult" finished-at="2025-07-21T11:26:19 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testOnlyEMICalculatorFields status=SUCCESS method=LoanEMITest.testOnlyEMICalculatorFields()[pri:3, instance:com.loanemi.tests.LoanEMITest@2fab4aff] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testEMICalculatorUIValidation()[pri:4, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:26:19 IST" name="testEMICalculatorUIValidation" finished-at="2025-07-21T11:26:58 IST" duration-ms="39077" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEMICalculatorUIValidation -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:26:58 IST" name="captureResult" finished-at="2025-07-21T11:26:58 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testEMICalculatorUIValidation status=SUCCESS method=LoanEMITest.testEMICalculatorUIValidation()[pri:4, instance:com.loanemi.tests.LoanEMITest@2fab4aff] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testOnlyLoanAmountCalculatorFields()[pri:5, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:26:58 IST" name="testOnlyLoanAmountCalculatorFields" finished-at="2025-07-21T11:27:37 IST" duration-ms="39501" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOnlyLoanAmountCalculatorFields -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:27:37 IST" name="captureResult" finished-at="2025-07-21T11:27:37 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testOnlyLoanAmountCalculatorFields status=SUCCESS method=LoanEMITest.testOnlyLoanAmountCalculatorFields()[pri:5, instance:com.loanemi.tests.LoanEMITest@2fab4aff] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testLoanAmountCalculatorUIValidation()[pri:6, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:27:37 IST" name="testLoanAmountCalculatorUIValidation" finished-at="2025-07-21T11:28:16 IST" duration-ms="39059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoanAmountCalculatorUIValidation -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:28:16 IST" name="captureResult" finished-at="2025-07-21T11:28:16 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoanAmountCalculatorUIValidation status=SUCCESS method=LoanEMITest.testLoanAmountCalculatorUIValidation()[pri:6, instance:com.loanemi.tests.LoanEMITest@2fab4aff] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testOnlyLoanTenureCalculatorFields()[pri:7, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:28:16 IST" name="testOnlyLoanTenureCalculatorFields" finished-at="2025-07-21T11:28:56 IST" duration-ms="39402" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOnlyLoanTenureCalculatorFields -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:28:56 IST" name="captureResult" finished-at="2025-07-21T11:28:56 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testOnlyLoanTenureCalculatorFields status=SUCCESS method=LoanEMITest.testOnlyLoanTenureCalculatorFields()[pri:7, instance:com.loanemi.tests.LoanEMITest@2fab4aff] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testLoanTenureCalculatorUIValidation()[pri:8, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:28:56 IST" name="testLoanTenureCalculatorUIValidation" finished-at="2025-07-21T11:29:35 IST" duration-ms="38808" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoanTenureCalculatorUIValidation -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:29:35 IST" name="captureResult" finished-at="2025-07-21T11:29:35 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoanTenureCalculatorUIValidation status=SUCCESS method=LoanEMITest.testLoanTenureCalculatorUIValidation()[pri:8, instance:com.loanemi.tests.LoanEMITest@2fab4aff] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testOnlyInterestRateCalculatorFields()[pri:9, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:29:35 IST" name="testOnlyInterestRateCalculatorFields" finished-at="2025-07-21T11:30:14 IST" duration-ms="39597" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOnlyInterestRateCalculatorFields -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:30:14 IST" name="captureResult" finished-at="2025-07-21T11:30:14 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testOnlyInterestRateCalculatorFields status=SUCCESS method=LoanEMITest.testOnlyInterestRateCalculatorFields()[pri:9, instance:com.loanemi.tests.LoanEMITest@2fab4aff] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testInterestRateCalculatorUIValidation()[pri:10, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:30:14 IST" name="testInterestRateCalculatorUIValidation" finished-at="2025-07-21T11:30:53 IST" duration-ms="38865" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInterestRateCalculatorUIValidation -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:30:53 IST" name="captureResult" finished-at="2025-07-21T11:30:53 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInterestRateCalculatorUIValidation status=SUCCESS method=LoanEMITest.testInterestRateCalculatorUIValidation()[pri:10, instance:com.loanemi.tests.LoanEMITest@2fab4aff] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="testCreditCardEMICalculatorCalculation()[pri:11, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:30:53 IST" name="testCreditCardEMICalculatorCalculation" finished-at="2025-07-21T11:31:32 IST" duration-ms="38838" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreditCardEMICalculatorCalculation -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:31:32 IST" name="captureResult" finished-at="2025-07-21T11:31:32 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCreditCardEMICalculatorCalculation status=SUCCESS method=LoanEMITest.testCreditCardEMICalculatorCalculation()[pri:11, instance:com.loanemi.tests.LoanEMITest@2fab4aff] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.loanemi.tests.LoanEMITest@2fab4aff]" started-at="2025-07-21T11:31:32 IST" name="tearDown" finished-at="2025-07-21T11:31:37 IST" duration-ms="5544" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.loanemi.tests.LoanEMITest -->
+    </test> <!-- TestNG - Chrome -->
+  </suite> <!-- Loan EMI Automation Suite -->
+</testng-results>

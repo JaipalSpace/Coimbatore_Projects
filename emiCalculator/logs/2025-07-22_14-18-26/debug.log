@@ -1,0 +1,1059 @@
+2025-07-22 14:18:27 INFO  [ConfigReader] - Config properties loaded successfully from 'config.properties'
+2025-07-22 14:18:27 INFO  [TestNgExecutionLogger] - TestNG @BeforeSuite: Initiating pre-run cleanup...
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 086add20-b315-425c-a4a0-78877219a581-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 09292361-a620-4ee2-ab2a-9824ee1f38a0-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 0d5fb220-763d-441a-baf6-732a2882638c-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 151fb3d8-7ee0-40b6-afe6-384457250548-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 1710cf1b-10ea-4385-a696-8cbe46483738-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 177585d0-5e58-4938-90c4-1d5167e45de1-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 27f97812-4b38-44c3-84e4-2ec106bfa0ff-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 283b5c66-2caa-4083-9896-db47fcdf913f-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 2dcc8e37-745d-4b5c-90fb-e45baff4d3c3-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 32411b56-b3b1-4f9f-8836-b5887d2ad758-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 36205d22-be1f-4067-a419-e5bb9828c95d-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 3b275629-e58c-439e-9e9c-11d48a882c07-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 5709ff2f-890c-4252-86ab-3af1bc82e126-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 591f5112-89d8-4f5e-9d55-2723a7a7d4b3-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 5f699f88-f081-4dd8-9231-47d3da91465d-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 6502b345-75cf-4f78-8b2b-ef3af3aed219-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 66723049-5960-4815-8c1d-edfe6faee96c-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 676c2158-cb7f-4136-943e-8e38a074d78b-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 6d8e3d36-53ef-475e-bd12-a9bb59295461-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 6fe1e021-6859-4336-94da-a9c309ec523b-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 7caacaa2-e6d2-4e1a-a092-9bb5b603da1e-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 81862710-b1fd-4795-9b3a-5bd8c7b3dab7-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 81c88db4-bb98-445c-a06f-661738654bce-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → 84cef22d-448e-4583-aacf-e60115bc8a10-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → a13d938f-9563-437b-9863-dcaf0a28b368-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → a3a4aaaf-73c5-478a-9f88-bfb7b72c8345-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → ab3f854e-bcc2-4a1b-9db0-4dcf3f9c185c-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → ac49f84b-9e13-4fc1-a185-4eb14bd28409-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → b2fd6ad6-1c44-40e5-8f84-70bcd6de3226-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → b6c98c5b-573c-4550-984e-7d15ae4e3819-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → b77ce1f1-6da4-4096-88bc-bf94e2472698-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → b8c642d9-8ccc-4e7c-9a9d-3fdd2e01a28d-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → ba980e38-0b8b-48c5-8dcb-f5603228450a-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → c0ebe51a-887a-4004-b682-0a50cf03508f-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → c36b3218-ae33-4032-87b4-d19052789022-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → cc48c528-c796-4a09-93d4-46072e1ed121-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → cd5908d9-1268-4462-8730-38afd92b884e-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → d72ac304-c3f5-4056-a7df-bb5d8fe64ab8-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → d7cbab88-ce10-4f59-a21f-e0e32b8db5a2-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → d9be2377-7de9-4fff-af89-ede19180343f-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → dbe40c11-11c6-4b84-a390-ca1074cf599c-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → df772067-4c3a-4e0d-b34a-f9b1191fa2e3-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → e0b0816b-3dc4-4773-80f2-3013c9b0e5a1-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → e17bbf99-e181-4828-9363-093c4eb29700-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → ec1b9dce-259b-4c55-b587-e774c22694be-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → f5fd195a-6f00-4462-88de-1cfbdf1f73a3-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → f7601a6c-e9f4-48ae-abdd-32c688e213d3-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → fb478d4f-b699-4f0a-bf7b-81c71bdc1013-result.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: Deleted previous result file → ff654a09-b5fd-4088-b5c3-684f8442110c-container.json
+2025-07-22 14:18:27 INFO  [SetupLogger] - Allure Cleanup: All previous allure results cleared.
+2025-07-22 14:18:27 INFO  [TestNgExecutionLogger] - Pre-run cleanup completed. Starting test suite execution...
+2025-07-22 14:18:27 INFO  [TestNgExecutionLogger] - TestNG: Initializing driver for browser: chrome
+2025-07-22 14:18:27 INFO  [ExtentReportUtil] - ExtentReports initialized successfully at path: C:\Users\2407257\eclipse-workspace\emiCalculator/reports/LoanEMI_Report_2025-07-22_14-18-27.html
+2025-07-22 14:18:27 INFO  [DriverLogger] - Execution mode: LOCAL
+2025-07-22 14:18:36 INFO  [DriverLogger] - Local Chrome browser launched
+2025-07-22 14:19:15 INFO  [TestNgExecutionLogger] - Navigated to base URL: https://emicalculator.net/
+2025-07-22 14:19:15 INFO  [TestNgExecutionLogger] - TestNG: Running Car Loan EMI calculation test
+2025-07-22 14:19:15 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Car Loan EMI Calculation
+2025-07-22 14:19:15 INFO  [JsonUtil] - Attempting to read test case 'TC01' from file: src/test/resources/test-data/inputData.json
+2025-07-22 14:19:16 INFO  [JsonUtil] - Successfully retrieved test case 'TC01'
+2025-07-22 14:19:16 INFO  [CarLoanLogger] - Initialized CarLoanPage with testData key 'TC01'
+2025-07-22 14:19:16 INFO  [CarLoanLogger] - Starting Car Loan calculation using test data
+2025-07-22 14:19:16 DEBUG [CarLoanLogger] - Test Inputs — Amount: ₹1500000, Rate: 9.5%, Tenure: 1 year(s)
+2025-07-22 14:19:16 INFO  [CarLoanLogger] - Clicked on Car Loan tab
+2025-07-22 14:19:16 INFO  [WaitUtil] - Implicit wait applied for 2 seconds
+2025-07-22 14:19:16 DEBUG [CarLoanLogger] - Entered Loan Amount: ₹1500000
+2025-07-22 14:19:16 DEBUG [CarLoanLogger] - Entered Interest Rate: 9.5%
+2025-07-22 14:19:16 DEBUG [CarLoanLogger] - Entered Loan Tenure: 1 year(s)
+2025-07-22 14:19:17 DEBUG [CarLoanLogger] - Selected EMI Advance and then EMI Arrears options
+2025-07-22 14:19:17 INFO  [WaitUtil] - Implicit wait applied for 2 seconds
+2025-07-22 14:19:17 DEBUG [CarLoanLogger] - Fetched from page — EMI: ₹131525.0, Interest: ₹78303.0
+2025-07-22 14:19:17 INFO  [CarLoanLogger] - Expected EMI: ₹131525.27, Actual EMI: ₹131525.0
+2025-07-22 14:19:17 INFO  [CarLoanLogger] - Expected Interest: ₹78303.21, Actual Interest: ₹78303.0
+2025-07-22 14:19:17 INFO  [CarLoanLogger] - Validation passed — EMI and Interest match expected values
+2025-07-22 14:19:17 INFO  [TestNgExecutionLogger] - TestNG: Test 'testCarLoanEMICalculation' passed
+2025-07-22 14:19:17 INFO  [TestNgExecutionLogger] - TestNG: Running Home Loan EMI data extraction test
+2025-07-22 14:19:17 INFO  [ExtentReportUtil] - ExtentTest created for scenario: Home Loan EMI Data Extraction
+2025-07-22 14:19:17 INFO  [JsonUtil] - Attempting to read test case 'TC02' from file: src/test/resources/test-data/inputData.json
+2025-07-22 14:19:17 INFO  [JsonUtil] - Successfully retrieved test case 'TC02'
+2025-07-22 14:19:17 INFO  [HomeLoanLogger] - Initialized HomeLoanPage with test data key 'TC02'
+2025-07-22 14:19:17 INFO  [HomeLoanLogger] - Navigating to Home Loan EMI Calculator
+2025-07-22 14:19:17 DEBUG [HomeLoanLogger] - Clicked on Loan Calculator Menu
+2025-07-22 14:19:56 DEBUG [HomeLoanLogger] - Clicked on Home Loan Tab
+2025-07-22 14:19:56 INFO  [WaitUtil] - Implicit wait applied for 2 seconds
+2025-07-22 14:19:56 INFO  [HomeLoanLogger] - Filling Home Loan form
+2025-07-22 14:19:56 INFO  [JavaScriptUtil] - JavaScript setInputValue triggered on element with value: '6500000'
+2025-07-22 14:19:56 DEBUG [HomeLoanLogger] - Home Value: ₹6500000
+2025-07-22 14:19:56 INFO  [JavaScriptUtil] - JavaScript setInputValue triggered on element with value: '20'
+2025-07-22 14:19:56 DEBUG [HomeLoanLogger] - Down Payment (%): 20
+2025-07-22 14:19:56 INFO  [JavaScriptUtil] - JavaScript setInputValue triggered on element with value: '0'
+2025-07-22 14:19:56 DEBUG [HomeLoanLogger] - Loan Insurance Amount: ₹0
+2025-07-22 14:19:56 INFO  [JavaScriptUtil] - JavaScript setInputValue triggered on element with value: '5200000'
+2025-07-22 14:19:56 DEBUG [HomeLoanLogger] - Loan Amount: ₹5200000
+2025-07-22 14:19:56 INFO  [JavaScriptUtil] - JavaScript setInputValue triggered on element with value: '9.0'
+2025-07-22 14:19:56 DEBUG [HomeLoanLogger] - Interest Rate: 9.0%
+2025-07-22 14:19:56 INFO  [JavaScriptUtil] - JavaScript setInputValue triggered on element with value: '2'
+2025-07-22 14:19:56 DEBUG [HomeLoanLogger] - Loan Tenure: 2 years
+2025-07-22 14:19:56 INFO  [JavaScriptUtil] - JavaScript setInputValue triggered on element with value: '0.25'
+2025-07-22 14:19:56 DEBUG [HomeLoanLogger] - Loan Fees (%): 0.25
+2025-07-22 14:19:56 INFO  [JavaScriptUtil] - JavaScript setInputValue triggered on element with value: '10'
+2025-07-22 14:19:56 DEBUG [HomeLoanLogger] - One-Time Expenses: ₹10
+2025-07-22 14:19:56 INFO  [JavaScriptUtil] - JavaScript setInputValue triggered on element with value: '0.25'
+2025-07-22 14:19:56 DEBUG [HomeLoanLogger] - Property Taxes (%): 0.25
+2025-07-22 14:19:56 INFO  [JavaScriptUtil] - JavaScript setInputValue triggered on element with value: '0.05'
+2025-07-22 14:19:56 DEBUG [HomeLoanLogger] - Home Insurance (annual %): 0.05
+2025-07-22 14:19:56 INFO  [JavaScriptUtil] - JavaScript setInputValue triggered on element with value: '2500'
+2025-07-22 14:19:56 DEBUG [HomeLoanLogger] - Maintenance Expenses: ₹2500
+2025-07-22 14:19:57 INFO  [HomeLoanLogger] - Clicked on 'Add Prepayments'
+2025-07-22 14:19:57 INFO  [JavaScriptUtil] - JavaScript setInputValue triggered on element with value: '0'
+2025-07-22 14:19:57 DEBUG [HomeLoanLogger] - Extra Monthly Payment: ₹0
+2025-07-22 14:19:57 INFO  [JavaScriptUtil] - JavaScript setInputValue triggered on element with value: '0'
+2025-07-22 14:19:57 DEBUG [HomeLoanLogger] - Extra Yearly Payment: ₹0
+2025-07-22 14:19:57 INFO  [JavaScriptUtil] - JavaScript setInputValue triggered on element with value: '0'
+2025-07-22 14:19:57 DEBUG [HomeLoanLogger] - Extra Quarterly Payment: ₹0
+2025-07-22 14:19:57 INFO  [JavaScriptUtil] - JavaScript setInputValue triggered on element with value: '0'
+2025-07-22 14:19:57 DEBUG [HomeLoanLogger] - Extra One-Time Payment: ₹0
+2025-07-22 14:19:57 INFO  [HomeLoanLogger] - Home loan form filled successfully
+2025-07-22 14:19:57 INFO  [HomeLoanLogger] - Starting summary extraction to Excel
+2025-07-22 14:19:57 INFO  [HomeLoanLogger] - Extracting EMI summary to sheet 'LoanDetails'
+2025-07-22 14:19:57 INFO  [ExcelLogger] - Clearing sheet 'LoanDetails' in file 'src/test/resources/test-data/emi_data.xlsx'
+2025-07-22 14:19:58 INFO  [ExcelLogger] - Removed existing sheet: LoanDetails
+2025-07-22 14:19:58 INFO  [ExcelLogger] - Recreated fresh sheet: LoanDetails
+2025-07-22 14:19:58 INFO  [ExcelLogger] - Sheet 'LoanDetails' cleared and Excel file updated
+2025-07-22 14:19:58 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 0, Column: 0, Value: Home loan details
+2025-07-22 14:19:58 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:58 INFO  [ExcelLogger] - Successfully set cell value at row 0, column 0
+2025-07-22 14:19:58 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:58 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 2, Column: 0, Value: Principal & Interest (EMI)
+2025-07-22 14:19:58 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Successfully set cell value at row 2, column 0
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 2, Column: 1, Value: ₹ 2,37,561
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Successfully set cell value at row 2, column 1
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:59 DEBUG [HomeLoanLogger] - Principal & Interest (EMI): ₹ 2,37,561
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 3, Column: 0, Value: Monthly Extra Payment
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Successfully set cell value at row 3, column 0
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 3, Column: 1, Value: ₹ 0
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Successfully set cell value at row 3, column 1
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:59 DEBUG [HomeLoanLogger] - Monthly Extra Payment: ₹ 0
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 4, Column: 0, Value: Property Taxes
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Successfully set cell value at row 4, column 0
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 4, Column: 1, Value: ₹ 1,354
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Successfully set cell value at row 4, column 1
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:59 DEBUG [HomeLoanLogger] - Property Taxes: ₹ 1,354
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 5, Column: 0, Value: Home Insurance
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Successfully set cell value at row 5, column 0
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 5, Column: 1, Value: ₹ 271
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Successfully set cell value at row 5, column 1
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:59 DEBUG [HomeLoanLogger] - Home Insurance: ₹ 271
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 6, Column: 0, Value: Maintenance Expenses
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:19:59 INFO  [ExcelLogger] - Successfully set cell value at row 6, column 0
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 6, Column: 1, Value: ₹ 2,500
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Successfully set cell value at row 6, column 1
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 DEBUG [HomeLoanLogger] - Maintenance Expenses: ₹ 2,500
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 7, Column: 0, Value: Total Monthly Payment
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Successfully set cell value at row 7, column 0
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 7, Column: 1, Value: ₹ 2,41,686
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Successfully set cell value at row 7, column 1
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 DEBUG [HomeLoanLogger] - Total Monthly Payment: ₹ 2,41,686
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 8, Column: 0, Value: Down Payment, Fees & One-time Expenses
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Successfully set cell value at row 8, column 0
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 8, Column: 1, Value: ₹ 19,63,000
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Successfully set cell value at row 8, column 1
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 DEBUG [HomeLoanLogger] - Down Payment, Fees & One-time Expenses: ₹ 19,63,000
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 9, Column: 0, Value: Principal
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Successfully set cell value at row 9, column 0
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 9, Column: 1, Value: ₹ 52,00,000
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Successfully set cell value at row 9, column 1
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 DEBUG [HomeLoanLogger] - Principal: ₹ 52,00,000
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 10, Column: 0, Value: Prepayments
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Successfully set cell value at row 10, column 0
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 10, Column: 1, Value: ₹ 0
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Successfully set cell value at row 10, column 1
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:00 DEBUG [HomeLoanLogger] - Prepayments: ₹ 0
+2025-07-22 14:20:00 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 11, Column: 0, Value: Interest
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Successfully set cell value at row 11, column 0
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 11, Column: 1, Value: ₹ 5,01,456
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Successfully set cell value at row 11, column 1
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:01 DEBUG [HomeLoanLogger] - Interest: ₹ 5,01,456
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 12, Column: 0, Value: Taxes, Insurance & Maintenance
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Successfully set cell value at row 12, column 0
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 12, Column: 1, Value: ₹ 99,000
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Successfully set cell value at row 12, column 1
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:01 DEBUG [HomeLoanLogger] - Taxes, Insurance & Maintenance: ₹ 99,000
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 13, Column: 0, Value: Total of All Payments
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Successfully set cell value at row 13, column 0
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: LoanDetails, Row: 13, Column: 1, Value: ₹ 77,63,456
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Successfully set cell value at row 13, column 1
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:01 DEBUG [HomeLoanLogger] - Total of All Payments: ₹ 77,63,456
+2025-07-22 14:20:01 INFO  [HomeLoanLogger] - Summary data successfully written to Excel
+2025-07-22 14:20:01 INFO  [HomeLoanLogger] - Validating monthly summary
+2025-07-22 14:20:01 INFO  [HomeLoanLogger] - Starting monthly summary validation
+2025-07-22 14:20:01 DEBUG [HomeLoanLogger] - Expected vs Actual breakdown:
+2025-07-22 14:20:01 DEBUG [HomeLoanLogger] - EMI - Expected: ₹237561.0, Actual: ₹237561.0
+2025-07-22 14:20:01 DEBUG [HomeLoanLogger] - Extra - Expected: ₹0.0, Actual: ₹0.0
+2025-07-22 14:20:01 DEBUG [HomeLoanLogger] - Tax - Expected: ₹1354.0, Actual: ₹1354.0
+2025-07-22 14:20:01 DEBUG [HomeLoanLogger] - Insurance - Expected: ₹271.0, Actual: ₹271.0
+2025-07-22 14:20:01 DEBUG [HomeLoanLogger] - Maintenance - Expected: ₹2500.0, Actual: ₹2500.0
+2025-07-22 14:20:01 DEBUG [HomeLoanLogger] - Total Payment - Expected: ₹241686.0, Actual: ₹241686.0
+2025-07-22 14:20:01 INFO  [HomeLoanLogger] - Monthly summary validation passed
+2025-07-22 14:20:01 INFO  [HomeLoanLogger] - Extracting yearly & monthly EMI schedule to Excel
+2025-07-22 14:20:01 INFO  [HomeLoanLogger] - Starting extraction of yearly & monthly EMI data to Excel
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Clearing sheet 'YearlyData' in file 'src/test/resources/test-data/emi_data.xlsx'
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Removed existing sheet: YearlyData
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Recreated fresh sheet: YearlyData
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Sheet 'YearlyData' cleared and Excel file updated
+2025-07-22 14:20:01 DEBUG [HomeLoanLogger] - Cleared sheet: YearlyData
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 0, Column: 0, Value: Home Loan Payment Schedule (Yearly + Monthly)
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Successfully set cell value at row 0, column 0
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 2, Column: 0, Value: Year
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Successfully set cell value at row 2, column 0
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:01 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 2, Column: 1, Value: Principal (A)
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Successfully set cell value at row 2, column 1
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 2, Column: 2, Value: Interest (B)
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Successfully set cell value at row 2, column 2
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 2, Column: 3, Value: Taxes, Home Insurance & Maintenance (C)
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Successfully set cell value at row 2, column 3
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 2, Column: 4, Value: Total Payment (A + B + C)
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Successfully set cell value at row 2, column 4
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 2, Column: 5, Value: Balance
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Successfully set cell value at row 2, column 5
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 2, Column: 6, Value: Loan Paid To Date
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Successfully set cell value at row 2, column 6
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 3, Column: 0, Value: 2025
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Successfully set cell value at row 3, column 0
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 3, Column: 1, Value: ₹ 12,13,927
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Successfully set cell value at row 3, column 1
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 3, Column: 2, Value: ₹ 2,11,437
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Successfully set cell value at row 3, column 2
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 3, Column: 3, Value: ₹ 24,750
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Successfully set cell value at row 3, column 3
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 3, Column: 4, Value: ₹ 14,50,114
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Successfully set cell value at row 3, column 4
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 3, Column: 5, Value: ₹ 39,86,073
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Successfully set cell value at row 3, column 5
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 3, Column: 6, Value: 23.34%
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Successfully set cell value at row 3, column 6
+2025-07-22 14:20:02 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:02 DEBUG [HomeLoanLogger] - Yearly row added: 2025
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 4, Column: 0, Value: Jul
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Successfully set cell value at row 4, column 0
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 4, Column: 1, Value: ₹ 1,98,561
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Successfully set cell value at row 4, column 1
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 4, Column: 2, Value: ₹ 39,000
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Successfully set cell value at row 4, column 2
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 4, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Successfully set cell value at row 4, column 3
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 4, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Successfully set cell value at row 4, column 4
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 4, Column: 5, Value: ₹ 50,01,439
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Successfully set cell value at row 4, column 5
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 4, Column: 6, Value: 3.82%
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Successfully set cell value at row 4, column 6
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 5, Column: 0, Value: Aug
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Successfully set cell value at row 5, column 0
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 5, Column: 1, Value: ₹ 2,00,050
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Successfully set cell value at row 5, column 1
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 5, Column: 2, Value: ₹ 37,511
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:03 INFO  [ExcelLogger] - Successfully set cell value at row 5, column 2
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 5, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Successfully set cell value at row 5, column 3
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 5, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Successfully set cell value at row 5, column 4
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 5, Column: 5, Value: ₹ 48,01,389
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Successfully set cell value at row 5, column 5
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 5, Column: 6, Value: 7.67%
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Successfully set cell value at row 5, column 6
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 6, Column: 0, Value: Sep
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Successfully set cell value at row 6, column 0
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 6, Column: 1, Value: ₹ 2,01,550
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Successfully set cell value at row 6, column 1
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 6, Column: 2, Value: ₹ 36,010
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Successfully set cell value at row 6, column 2
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 6, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Successfully set cell value at row 6, column 3
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 6, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Successfully set cell value at row 6, column 4
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 6, Column: 5, Value: ₹ 45,99,839
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Successfully set cell value at row 6, column 5
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 6, Column: 6, Value: 11.54%
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Successfully set cell value at row 6, column 6
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 7, Column: 0, Value: Oct
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Successfully set cell value at row 7, column 0
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 7, Column: 1, Value: ₹ 2,03,062
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Successfully set cell value at row 7, column 1
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 7, Column: 2, Value: ₹ 34,499
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Successfully set cell value at row 7, column 2
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 7, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Successfully set cell value at row 7, column 3
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 7, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Successfully set cell value at row 7, column 4
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:04 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 7, Column: 5, Value: ₹ 43,96,777
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Successfully set cell value at row 7, column 5
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 7, Column: 6, Value: 15.45%
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Successfully set cell value at row 7, column 6
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 8, Column: 0, Value: Nov
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Successfully set cell value at row 8, column 0
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 8, Column: 1, Value: ₹ 2,04,585
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Successfully set cell value at row 8, column 1
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 8, Column: 2, Value: ₹ 32,976
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Successfully set cell value at row 8, column 2
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 8, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Successfully set cell value at row 8, column 3
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 8, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Successfully set cell value at row 8, column 4
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 8, Column: 5, Value: ₹ 41,92,193
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Successfully set cell value at row 8, column 5
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 8, Column: 6, Value: 19.38%
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Successfully set cell value at row 8, column 6
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 9, Column: 0, Value: Dec
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Successfully set cell value at row 9, column 0
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 9, Column: 1, Value: ₹ 2,06,119
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Successfully set cell value at row 9, column 1
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 9, Column: 2, Value: ₹ 31,441
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Successfully set cell value at row 9, column 2
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 9, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Successfully set cell value at row 9, column 3
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 9, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Successfully set cell value at row 9, column 4
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 9, Column: 5, Value: ₹ 39,86,073
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Successfully set cell value at row 9, column 5
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:05 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 9, Column: 6, Value: 23.34%
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Successfully set cell value at row 9, column 6
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 DEBUG [HomeLoanLogger] - Monthly rows for year 'year2025' exported
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 10, Column: 0, Value: 2026
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Successfully set cell value at row 10, column 0
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 10, Column: 1, Value: ₹ 25,97,389
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Successfully set cell value at row 10, column 1
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 10, Column: 2, Value: ₹ 2,53,339
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Successfully set cell value at row 10, column 2
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 10, Column: 3, Value: ₹ 49,500
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Successfully set cell value at row 10, column 3
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 10, Column: 4, Value: ₹ 29,00,228
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Successfully set cell value at row 10, column 4
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 10, Column: 5, Value: ₹ 13,88,684
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Successfully set cell value at row 10, column 5
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 10, Column: 6, Value: 73.29%
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Successfully set cell value at row 10, column 6
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 DEBUG [HomeLoanLogger] - Yearly row added: 2026
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 11, Column: 0, Value: Jan
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Successfully set cell value at row 11, column 0
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 11, Column: 1, Value: ₹ 2,07,665
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Successfully set cell value at row 11, column 1
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 11, Column: 2, Value: ₹ 29,896
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Successfully set cell value at row 11, column 2
+2025-07-22 14:20:06 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 11, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 11, column 3
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 11, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 11, column 4
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 11, Column: 5, Value: ₹ 37,78,408
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 11, column 5
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 11, Column: 6, Value: 27.34%
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 11, column 6
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 12, Column: 0, Value: Feb
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 12, column 0
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 12, Column: 1, Value: ₹ 2,09,223
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 12, column 1
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 12, Column: 2, Value: ₹ 28,338
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 12, column 2
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 12, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 12, column 3
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 12, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 12, column 4
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 12, Column: 5, Value: ₹ 35,69,186
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 12, column 5
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 12, Column: 6, Value: 31.36%
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 12, column 6
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 13, Column: 0, Value: Mar
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 13, column 0
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 13, Column: 1, Value: ₹ 2,10,792
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 13, column 1
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 13, Column: 2, Value: ₹ 26,769
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 13, column 2
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 13, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 13, column 3
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 13, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 13, column 4
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 13, Column: 5, Value: ₹ 33,58,394
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 13, column 5
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 13, Column: 6, Value: 35.42%
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Successfully set cell value at row 13, column 6
+2025-07-22 14:20:07 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 14, Column: 0, Value: Apr
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Successfully set cell value at row 14, column 0
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 14, Column: 1, Value: ₹ 2,12,373
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Successfully set cell value at row 14, column 1
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 14, Column: 2, Value: ₹ 25,188
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Successfully set cell value at row 14, column 2
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 14, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Successfully set cell value at row 14, column 3
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 14, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Successfully set cell value at row 14, column 4
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 14, Column: 5, Value: ₹ 31,46,021
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Successfully set cell value at row 14, column 5
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 14, Column: 6, Value: 39.5%
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Successfully set cell value at row 14, column 6
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 15, Column: 0, Value: May
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Successfully set cell value at row 15, column 0
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 15, Column: 1, Value: ₹ 2,13,966
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Successfully set cell value at row 15, column 1
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 15, Column: 2, Value: ₹ 23,595
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Successfully set cell value at row 15, column 2
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 15, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Successfully set cell value at row 15, column 3
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 15, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Successfully set cell value at row 15, column 4
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 15, Column: 5, Value: ₹ 29,32,056
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Successfully set cell value at row 15, column 5
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 15, Column: 6, Value: 43.61%
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Successfully set cell value at row 15, column 6
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 16, Column: 0, Value: Jun
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Successfully set cell value at row 16, column 0
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:08 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 16, Column: 1, Value: ₹ 2,15,570
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Successfully set cell value at row 16, column 1
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 16, Column: 2, Value: ₹ 21,990
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Successfully set cell value at row 16, column 2
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 16, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Successfully set cell value at row 16, column 3
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 16, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Successfully set cell value at row 16, column 4
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 16, Column: 5, Value: ₹ 27,16,485
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Successfully set cell value at row 16, column 5
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 16, Column: 6, Value: 47.76%
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Successfully set cell value at row 16, column 6
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 17, Column: 0, Value: Jul
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Successfully set cell value at row 17, column 0
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 17, Column: 1, Value: ₹ 2,17,187
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Successfully set cell value at row 17, column 1
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 17, Column: 2, Value: ₹ 20,374
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Successfully set cell value at row 17, column 2
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 17, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Successfully set cell value at row 17, column 3
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 17, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Successfully set cell value at row 17, column 4
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 17, Column: 5, Value: ₹ 24,99,298
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Successfully set cell value at row 17, column 5
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 17, Column: 6, Value: 51.94%
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Successfully set cell value at row 17, column 6
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 18, Column: 0, Value: Aug
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Successfully set cell value at row 18, column 0
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 18, Column: 1, Value: ₹ 2,18,816
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Successfully set cell value at row 18, column 1
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 18, Column: 2, Value: ₹ 18,745
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Successfully set cell value at row 18, column 2
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:09 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 18, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 18, column 3
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 18, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 18, column 4
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 18, Column: 5, Value: ₹ 22,80,482
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 18, column 5
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 18, Column: 6, Value: 56.14%
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 18, column 6
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 19, Column: 0, Value: Sep
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 19, column 0
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 19, Column: 1, Value: ₹ 2,20,457
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 19, column 1
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 19, Column: 2, Value: ₹ 17,104
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 19, column 2
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 19, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 19, column 3
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 19, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 19, column 4
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 19, Column: 5, Value: ₹ 20,60,025
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 19, column 5
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 19, Column: 6, Value: 60.38%
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 19, column 6
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 20, Column: 0, Value: Oct
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 20, column 0
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 20, Column: 1, Value: ₹ 2,22,110
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 20, column 1
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 20, Column: 2, Value: ₹ 15,450
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 20, column 2
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 20, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 20, column 3
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 20, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 20, column 4
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 20, Column: 5, Value: ₹ 18,37,915
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 20, column 5
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 20, Column: 6, Value: 64.66%
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Successfully set cell value at row 20, column 6
+2025-07-22 14:20:10 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 21, Column: 0, Value: Nov
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 21, column 0
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 21, Column: 1, Value: ₹ 2,23,776
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 21, column 1
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 21, Column: 2, Value: ₹ 13,784
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 21, column 2
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 21, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 21, column 3
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 21, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 21, column 4
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 21, Column: 5, Value: ₹ 16,14,139
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 21, column 5
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 21, Column: 6, Value: 68.96%
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 21, column 6
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 22, Column: 0, Value: Dec
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 22, column 0
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 22, Column: 1, Value: ₹ 2,25,455
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 22, column 1
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 22, Column: 2, Value: ₹ 12,106
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 22, column 2
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 22, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 22, column 3
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 22, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 22, column 4
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 22, Column: 5, Value: ₹ 13,88,684
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 22, column 5
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 22, Column: 6, Value: 73.29%
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 22, column 6
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 DEBUG [HomeLoanLogger] - Monthly rows for year 'year2026' exported
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 23, Column: 0, Value: 2027
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 23, column 0
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 23, Column: 1, Value: ₹ 13,88,684
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 23, column 1
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 23, Column: 2, Value: ₹ 36,680
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 23, column 2
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 23, Column: 3, Value: ₹ 24,750
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 23, column 3
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 23, Column: 4, Value: ₹ 14,50,114
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 23, column 4
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 23, Column: 5, Value: ₹ 0
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 23, column 5
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 23, Column: 6, Value: 100%
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Successfully set cell value at row 23, column 6
+2025-07-22 14:20:11 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:11 DEBUG [HomeLoanLogger] - Yearly row added: 2027
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 24, Column: 0, Value: Jan
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Successfully set cell value at row 24, column 0
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 24, Column: 1, Value: ₹ 2,27,146
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Successfully set cell value at row 24, column 1
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 24, Column: 2, Value: ₹ 10,415
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Successfully set cell value at row 24, column 2
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 24, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Successfully set cell value at row 24, column 3
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 24, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Successfully set cell value at row 24, column 4
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 24, Column: 5, Value: ₹ 11,61,539
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Successfully set cell value at row 24, column 5
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 24, Column: 6, Value: 77.66%
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Successfully set cell value at row 24, column 6
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 25, Column: 0, Value: Feb
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Successfully set cell value at row 25, column 0
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 25, Column: 1, Value: ₹ 2,28,849
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:12 INFO  [ExcelLogger] - Successfully set cell value at row 25, column 1
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 25, Column: 2, Value: ₹ 8,712
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Successfully set cell value at row 25, column 2
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 25, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Successfully set cell value at row 25, column 3
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 25, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Successfully set cell value at row 25, column 4
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 25, Column: 5, Value: ₹ 9,32,689
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Successfully set cell value at row 25, column 5
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 25, Column: 6, Value: 82.06%
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Successfully set cell value at row 25, column 6
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 26, Column: 0, Value: Mar
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Successfully set cell value at row 26, column 0
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 26, Column: 1, Value: ₹ 2,30,565
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Successfully set cell value at row 26, column 1
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 26, Column: 2, Value: ₹ 6,995
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Successfully set cell value at row 26, column 2
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 26, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Successfully set cell value at row 26, column 3
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 26, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Successfully set cell value at row 26, column 4
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 26, Column: 5, Value: ₹ 7,02,124
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Successfully set cell value at row 26, column 5
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 26, Column: 6, Value: 86.5%
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Successfully set cell value at row 26, column 6
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 27, Column: 0, Value: Apr
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Successfully set cell value at row 27, column 0
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 27, Column: 1, Value: ₹ 2,32,295
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Successfully set cell value at row 27, column 1
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 27, Column: 2, Value: ₹ 5,266
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Successfully set cell value at row 27, column 2
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 27, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Successfully set cell value at row 27, column 3
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:13 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 27, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Successfully set cell value at row 27, column 4
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 27, Column: 5, Value: ₹ 4,69,829
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Successfully set cell value at row 27, column 5
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 27, Column: 6, Value: 90.96%
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Successfully set cell value at row 27, column 6
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 28, Column: 0, Value: May
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Successfully set cell value at row 28, column 0
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 28, Column: 1, Value: ₹ 2,34,037
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Successfully set cell value at row 28, column 1
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 28, Column: 2, Value: ₹ 3,524
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Successfully set cell value at row 28, column 2
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 28, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Successfully set cell value at row 28, column 3
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 28, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Successfully set cell value at row 28, column 4
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 28, Column: 5, Value: ₹ 2,35,792
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Successfully set cell value at row 28, column 5
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 28, Column: 6, Value: 95.47%
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Successfully set cell value at row 28, column 6
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 29, Column: 0, Value: Jun
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Successfully set cell value at row 29, column 0
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 29, Column: 1, Value: ₹ 2,35,792
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Successfully set cell value at row 29, column 1
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 29, Column: 2, Value: ₹ 1,768
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Successfully set cell value at row 29, column 2
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 29, Column: 3, Value: ₹ 4,125
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Successfully set cell value at row 29, column 3
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 29, Column: 4, Value: ₹ 2,41,686
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Successfully set cell value at row 29, column 4
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 29, Column: 5, Value: ₹ 0
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Successfully set cell value at row 29, column 5
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Attempting to write to Excel: src/test/resources/test-data/emi_data.xlsx, Sheet: YearlyData, Row: 29, Column: 6, Value: 100%
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Existing Excel file found: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Successfully set cell value at row 29, column 6
+2025-07-22 14:20:14 INFO  [ExcelLogger] - Excel write completed and file saved: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 DEBUG [HomeLoanLogger] - Monthly rows for year 'year2027' exported
+2025-07-22 14:20:14 INFO  [HomeLoanLogger] - Yearly and monthly EMI data saved to: src/test/resources/test-data/emi_data.xlsx
+2025-07-22 14:20:14 INFO  [TestNgExecutionLogger] - TestNG: Test 'testHomeLoanEMIDataExtraction' passed
+2025-07-22 14:20:14 INFO  [TestNgExecutionLogger] - TestNG: Quitting WebDriver and flushing ExtentReports
+2025-07-22 14:20:15 INFO  [ScreenshotUtil] - Screenshot captured and saved: C:\Users\2407257\eclipse-workspace\emiCalculator\screenshots\Before_Browser_Close_20250722_142015.png
+2025-07-22 14:20:19 INFO  [DriverLogger] - Driver session closed and removed from thread
+2025-07-22 14:20:20 INFO  [ExtentReportUtil] - ExtentReports flushed and written to disk.
+2025-07-22 14:20:20 INFO  [TestNgExecutionLogger] - TestNG Suite completed. Preparing to launch Allure report...
+2025-07-22 14:20:20 INFO  [SetupLogger] - Allure: Generating Allure report... [allure-2.34.1\bin\allure.bat    , generate, target/allure-results, -o, target/allure-report, --clean]
+2025-07-22 14:20:35 INFO  [SetupLogger] - Allure: Allure report generated successfully
+2025-07-22 14:20:35 INFO  [SetupLogger] - Allure: Opening Allure report... [allure-2.34.1\bin\allure.bat    , open, target/allure-report]

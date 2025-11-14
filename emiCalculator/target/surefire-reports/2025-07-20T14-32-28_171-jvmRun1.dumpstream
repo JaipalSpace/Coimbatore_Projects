@@ -1,0 +1,15 @@
+# Created at 2025-07-20T14:35:22.609
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Report successfully generated to target\allure-report'.
+
+# Created at 2025-07-20T14:35:24.992
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Starting web server...'.
+
+# Created at 2025-07-20T14:35:26.523
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Starting web server...'.
+
+# Created at 2025-07-20T14:35:29.020
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Server started at <http://127.0.0.1:56727>. Press <Ctrl+C> to exit'.
+
+# Created at 2025-07-20T14:35:33.099
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Server started at <http://127.0.0.1:56728>. Press <Ctrl+C> to exit'.
+
